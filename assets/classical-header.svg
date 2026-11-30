@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ancient wisdom, modern innovation</title>
+  <desc id="desc">A midnight-navy classical arch with gold columns, a geometric Greek-key border, and a quiet electric-blue star.</desc>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="0.58" stop-color="#18232d"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4c77c"/>
+      <stop offset="1" stop-color="#a77d3a"/>
+    </linearGradient>
+    <pattern id="grain" width="42" height="42" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="8" r="0.7" fill="#f2ead8" opacity="0.12"/>
+      <circle cx="29" cy="30" r="0.6" fill="#f2ead8" opacity="0.1"/>
+      <path d="M16 3l2 1M37 18l-2 2" stroke="#f2ead8" stroke-width="0.5" opacity="0.08"/>
+    </pattern>
+    <g id="column" fill="none" stroke="url(#gold)" stroke-linecap="square">
+      <path d="M18 54h124M25 64h110M31 72h98M39 78h82M43 80v164M58 80v164M72 80v164M87 80v164M101 80v164M116 80v164M125 78h-82M131 72H37M137 64H31M144 54H18M25 246h110M18 256h124M11 266h138" stroke-width="3"/>
+      <path d="M39 86h82M39 238h82" stroke-width="1" opacity="0.6"/>
+    </g>
+    <g id="key" fill="none" stroke="#c9a45c" stroke-width="2" opacity="0.72">
+      <path d="M0 10h12V2h16v16H12v8h16v16H12v-8H0M46 10h12V2h16v16H58v8h16v16H58v-8H46"/>
+    </g>
+  </defs>
+  <rect width="1200" height="360" rx="8" fill="url(#ground)"/>
+  <rect width="1200" height="360" rx="8" fill="url(#grain)"/>
+  <path d="M16 18h1168v324H16z" fill="none" stroke="#c9a45c" stroke-opacity="0.46"/>
+  <path d="M26 27h1148v306H26z" fill="none" stroke="#c9a45c" stroke-opacity="0.17"/>
+  <use href="#column" x="63" y="42" opacity="0.8"/>
+  <use href="#column" x="1013" y="42" opacity="0.8"/>
+  <path d="M204 285V155a396 396 0 0 1 792 0v130" fill="none" stroke="#c9a45c" stroke-width="2" opacity="0.22"/>
+  <path d="M222 285V160a378 378 0 0 1 756 0v125" fill="none" stroke="#c9a45c" stroke-width="1" opacity="0.12"/>
+  <use href="#key" x="288" y="296"/>
+  <use href="#key" x="844" y="296"/>
+  <path d="M474 296h252" stroke="#c9a45c" stroke-opacity="0.45"/>
+  <circle cx="600" cy="296" r="3" fill="#62b6cb"/>
+  <path d="M600 45l3.2 8.8 8.8 3.2-8.8 3.2-3.2 8.8-3.2-8.8-8.8-3.2 8.8-3.2z" fill="#62b6cb" opacity="0.9"/>
+  <text x="600" y="132" fill="#c9a45c" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="5" text-anchor="middle">A CLASSICAL MIND · A FORWARD VIEW</text>
+  <text x="600" y="190" fill="#f2ead8" font-family="Georgia, 'Times New Roman', serif" font-size="39" letter-spacing="1.5" text-anchor="middle">ANCIENT WISDOM</text>
+  <text x="600" y="231" fill="#d5c7aa" font-family="Georgia, 'Times New Roman', serif" font-size="22" text-anchor="middle">MODERN INNOVATION</text>
+  <text x="600" y="270" fill="#62b6cb" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" letter-spacing="2" text-anchor="middle">PER ASPERA AD ASTRA</text>
+</svg>
