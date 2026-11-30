@@ -17,7 +17,7 @@
   <a href="#interests">Interests</a> &nbsp;·&nbsp;
   <a href="#technology">Technology</a> &nbsp;·&nbsp;
   <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
-  <a href="#inspiration">Inspiration</a> &nbsp;·&nbsp;
+  <a href="#classical-inspiration">Inspiration</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
 </p>
 
@@ -35,7 +35,7 @@ I like bringing those threads together—thinking critically, learning by making
 
 <p align="center">
   <a href="https://vexelhub.me" aria-label="Visit VexelHub">
-    <img src="https://img.shields.io/badge/VEXELHUB-Explore%20the%20venture-C9A45C?style=for-the-badge&labelColor=101820" alt="Explore VexelHub">
+    <img src="https://img.shields.io/badge/VEXELHUB-Explore%20the%20venture-C9A45C?style=for-the-badge&amp;labelColor=101820" alt="Explore VexelHub">
   </a>
 </p>
 
@@ -51,11 +51,11 @@ I like bringing those threads together—thinking critically, learning by making
 Technologies reflected in my public projects:
 
 <p>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"></a>
-  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"></a>
+  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"></a>
 </p>
 
 ## Selected work
@@ -71,10 +71,10 @@ An interactive race-strategy prototype built with **React, TypeScript and Vite**
 These live cards summarize public GitHub data; if the card service is unavailable, my [GitHub profile and repositories](https://github.com/Lennosini) remain available directly.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lennosini&show_icons=true&hide_border=true&bg_color=101820&title_color=C9A45C&text_color=F2EAD8&icon_color=62B6CB" alt="Lennox's public GitHub contribution and repository statistics">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lennosini&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101820&amp;title_color=C9A45C&amp;text_color=F2EAD8&amp;icon_color=62B6CB" alt="Lennox's public GitHub contribution and repository statistics">
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lennosini&layout=compact&hide_border=true&bg_color=101820&title_color=C9A45C&text_color=F2EAD8" alt="Most-used languages in Lennox's public GitHub repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lennosini&amp;layout=compact&amp;hide_border=true&amp;bg_color=101820&amp;title_color=C9A45C&amp;text_color=F2EAD8" alt="Most-used languages in Lennox's public GitHub repositories">
 </p>
 
 ## Classical inspiration
